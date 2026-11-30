@@ -1,0 +1,38 @@
+{
+  "name": "apexstay-module-3",
+  "version": "1.0.0",
+  "description": "ApexStay Module 3 - Timekeeping and Payroll Processing (XianFire Framework)",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "xian": "nodemon index.js",
+    "migrate": "node migrate.js",
+    "create:admin": "node scripts/createAdmin.js",
+    "create:model": "node create.js model",
+    "create:controller": "node create.js controller",
+    "create:add-middleware": "node create.js middleware",
+    "create:upload-middleware": "node create.js upload-middleware",
+    "route:list": "node list-routes.js",
+    "route:cache": "node route-cache.js",
+    "setup-db": "node setup-db.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "express-session": "^1.19.0",
+    "hbs": "^4.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.9.2",
+    "sequelize": "^6.37.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "bin": {
+    "xian": "./bin/xian.js"
+  },
+  "main": "index.js"
+}

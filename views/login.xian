@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexStay | Timekeeping & Payroll Login</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+
+<body class="apex-login-page">
+
+<main class="apex-login-shell">
+
+    <section class="apex-login-brand">
+        <div class="apex-login-logo">ApexStay<span>.</span></div>
+
+        <div class="apex-login-intro">
+            <p class="apex-login-kicker">ApexStay ERP · Timekeeping & Payroll</p>
+
+            <h1>One workspace.<br><em>Better operations.</em></h1>
+
+            <p>Access employee attendance, work schedules, overtime and payroll processing.</p>
+        </div>
+
+        <div class="apex-login-foot">
+            Integrated Hotel Enterprise and Multi-Department Operations System
+        </div>
+    </section>
+
+    <section class="apex-login-form-panel">
+
+        <p class="eyebrow">Secure workspace access</p>
+
+        <h2>Welcome back</h2>
+
+        <p class="apex-login-subtitle">
+            Sign in to continue to Timekeeping & Payroll.
+        </p>
+
+        {{#if error}}
+            <div class="apex-login-error" role="alert">
+                {{error}}
+            </div>
+        {{/if}}
+
+        <form class="apex-login-form" method="POST" action="/login">
+
+            <label>
+                Email address
+                <input
+                    type="email"
+                    name="email"
+                    value="{{email}}"
+                    placeholder="Enter your HR email"
+                    autocomplete="email"
+                    required
+                    autofocus
+                >
+            </label>
+
+            <label>
+                Password
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </label>
+
+            <button class="apex-login-btn" type="submit">
+                Log in to ApexStay
+            </button>
+
+        </form>
+
+        <p class="apex-login-note">
+            Sign in using your existing HR Central Identity account.
+            <br>
+            No account registration is available in this module.
+        </p>
+
+    </section>
+
+</main>
+
+</body>
+</html>

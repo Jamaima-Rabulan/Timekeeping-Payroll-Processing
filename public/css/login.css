@@ -1,0 +1,23 @@
+
+/* ApexStay shared login page */
+.apex-login-page{min-height:100vh;margin:0;background:#f4f6f8;color:#17212b;font-family:Inter,"Segoe UI",Arial,sans-serif;display:grid;place-items:center;padding:32px;box-sizing:border-box}
+.apex-login-shell{width:min(100%,1000px);min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 24px 70px rgba(22,34,48,.12)}
+.apex-login-brand{background:linear-gradient(145deg,#102b36,#174b4c 65%,#23645d);color:#fff;padding:54px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.apex-login-brand:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-140px;bottom:-160px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.apex-login-logo{font-size:25px;font-weight:800;letter-spacing:-1px}.apex-login-logo span{color:#a9e0c6}
+.apex-login-intro{position:relative;z-index:1}.apex-login-kicker{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700;color:#a9e0c6}
+.apex-login-intro h1{font-size:42px;line-height:1.12;letter-spacing:-1.5px;margin:14px 0}.apex-login-intro h1 em{font-style:normal;color:#a9e0c6}.apex-login-intro p{color:rgba(255,255,255,.76);line-height:1.7;max-width:340px}
+.apex-login-foot{font-size:12px;color:rgba(255,255,255,.58);position:relative;z-index:1}
+.apex-login-form-panel{padding:58px 52px;display:flex;flex-direction:column;justify-content:center}
+.apex-login-form-panel .eyebrow{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:#668078;font-weight:800;margin:0 0 10px}
+.apex-login-form-panel h2{font-size:30px;letter-spacing:-.8px;margin:0 0 8px;color:#17212b}
+.apex-login-subtitle{color:#7b8790;font-size:14px;margin:0 0 28px}
+.apex-login-form{display:grid;gap:17px}
+.apex-login-form label{font-size:13px;font-weight:700;color:#34434a;display:grid;gap:8px}
+.apex-login-form input{width:100%;box-sizing:border-box;border:1px solid #dce3e4;border-radius:10px;padding:14px 15px;font:inherit;font-size:14px;outline:none;background:#fbfcfc}
+.apex-login-form input:focus{border-color:#438b75;box-shadow:0 0 0 3px rgba(67,139,117,.12)}
+.apex-login-btn{border:0;border-radius:10px;background:#174b4c;color:white;padding:15px;font-size:14px;font-weight:800;cursor:pointer;margin-top:5px}
+.apex-login-btn:hover{background:#103c3d}
+.apex-login-error{background:#fff0ef;border:1px solid #ffd2cd;color:#a33a32;padding:12px 14px;border-radius:9px;font-size:13px;margin-bottom:18px}
+.apex-login-note{font-size:12px;color:#849097;line-height:1.6;margin-top:24px}
+@media(max-width:760px){.apex-login-page{padding:14px}.apex-login-shell{grid-template-columns:1fr;min-height:0}.apex-login-brand{padding:30px;min-height:210px}.apex-login-intro h1{font-size:31px}.apex-login-foot{margin-top:28px}.apex-login-form-panel{padding:34px 28px}}
